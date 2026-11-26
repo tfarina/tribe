@@ -1129,7 +1129,7 @@ tribe_window_init(TribeWindow *window)
    * Statusbar
    */
   priv->statusbar = gtk_statusbar_new();
-  gtk_box_pack_start(GTK_BOX(vbox), priv->statusbar, FALSE, TRUE, 0);
+  gtk_box_pack_end(GTK_BOX(vbox), priv->statusbar, FALSE, FALSE, 0);
 
   priv->statusbar_cid = gtk_statusbar_get_context_id(GTK_STATUSBAR(priv->statusbar),
 						     "contact-message");
