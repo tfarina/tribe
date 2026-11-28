@@ -1102,13 +1102,13 @@ tribe_window_init(TribeWindow *window)
    * Menubar
    */
   menubar = _create_menubar(window);
-  gtk_box_pack_start(GTK_BOX(vbox), menubar, FALSE, TRUE, 0);
+  gtk_box_pack_start(GTK_BOX(vbox), menubar, FALSE, FALSE, 0);
 
   /*
    * Toolbar
    */
   _create_toolbar(window);
-  gtk_box_pack_start(GTK_BOX(vbox), priv->toolbar, FALSE, TRUE, 0);
+  gtk_box_pack_start(GTK_BOX(vbox), priv->toolbar, FALSE, FALSE, 0);
 
   /*
    * Scrolled window
