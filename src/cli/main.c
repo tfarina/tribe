@@ -13,17 +13,17 @@
 static const char *g_progname;
 
 typedef struct command_s {
-        int (*run)(int argc, char **argv);
         const char *name;
         const char *alt;
         const char *description;
+        int (*run)(int argc, char **argv);
 } command_t;
 
 static command_t cmds[] = {
-        { cmd_add,    "add",    NULL, "Creates a new contact" },
-        { cmd_modify, "modify", "mod", "Modifies an existing contact" },
-        { cmd_delete, "delete", "del", "Deletes the specified contact" },
-        { cmd_list,   "list",   "ls", "Lists all contacts" },
+        { "add",    NULL, "Creates a new contact", cmd_add },
+        { "modify", "mod", "Modifies an existing contact", cmd_modify },
+        { "delete", "del", "Deletes the specified contact", cmd_delete },
+        { "list",   "ls", "Lists all contacts", cmd_list },
 };
 
 static void usage(int status) {
